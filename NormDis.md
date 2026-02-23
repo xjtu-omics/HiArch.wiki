@@ -4,12 +4,9 @@ The `NormDis` module scales raw Hi-C contact matrices to a comparable size and n
 
 ![Fig S22](https://github.com/user-attachments/assets/9959a408-01c4-4e0e-96db-cd1cfd858300)
 
-Above Figure. Comparative performance of Hi-C normalization strategies.
-NormDis with SGD normalization strategy exhibit most accuracy in removing distance biases, avoiding overcorrection (linear fitting) or outlier susceptibility (diagonal mean).
+Above Figure: Comparison of Hi-C Normalization Methods
 
-Top: Normalized maps of Acropora millepora (Chromosome 1) processed by three normalization strategies. Bottom: Interaction frequencies (Red dots) and expected frequencies (black lines).
-
-Linear fitting: Artificially elevates long-distance interactions, marked by the gray triangle at the lower left corner. Diagonal mean: Distorted by a long-distance outlier, marked by the gray quadrilateral. **NormDis (used in this script)**: Corrects both biases, preserving true biological signals.
+This figure compares three Hi-C normalization strategies using _Acropora millepora_ data. The NormDis (SGD) method most accurately removes distance bias, avoiding the overcorrection of Linear Fitting (gray triangle) and the outlier distortion of Diagonal Mean (gray quadrilateral).
 
 
 ## Input Format
