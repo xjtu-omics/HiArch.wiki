@@ -8,7 +8,6 @@ Above Figure: Comparison of Hi-C Normalization Methods
 
 This figure compares three Hi-C normalization strategies using _Acropora millepora_ data. The NormDis (SGD) method most accurately removes distance bias, avoiding the overcorrection of Linear Fitting (gray triangle) and the outlier distortion of Diagonal Mean (gray quadrilateral).
 
-
 ## Input Format
 NormDis requires input in a **sparse matrix format** (`.mtx`), which can be converted from other common formats like `.hic` or `.cool`/`.mcool`.
 
@@ -25,3 +24,18 @@ If the input Hi-C matrix has low sequencing coverage or the chromosome is excess
 | `-fo`, `--fig_output` | No | Prefix (including path) for output diagnostic figures. | `None` |
 | `-df`, `--do_filt_chr_by_name` | No | If `True`, filters out contigs/scaffolds that are not considered primary chromosomes. It keeps only sequences whose names start with the same prefix as the longest chromosome (assumed to be a primary chromosome). | `True` |
 | `-cmd`, `--counts_must_decrease` | No | If `True`, ensures the expected average Hi-C contact counts monotonically decrease with increasing genomic distance. Set this to `True` for species like *Acropora millepora* where strong long-range contacts (indicative of global folding) might otherwise be over-normalized. | `True` |
+
+## NormDis Enhances Signal-to-Noise Ratio
+
+Below analysis demonstrates how the NormDis normalization process improves data quality by suppressing technical noise in Hi-C contact maps.
+
+(A) Processing Stages 
+Shows representative contact maps for Papaver somniferum at four stages: Raw → Denoised → Normalized (NormDis) → Denoised & Normalized.
+
+(B) Median Filtering Effect  
+Compares filter effects on raw vs. normalized maps. In raw maps, extreme values (high/low) are ignored; after normalization, all values contribute evenly to the median filter.
+
+(C) Noise Reduction Quantification  
+Box plots (n=30 species) confirm significant noise reduction after normalization for both short-range (p=1.45×10⁻⁶) and long-range (p=1.21×10⁻¹¹) interactions.
+
+![Fig S23](https://github.com/user-attachments/assets/0e867bf9-12a3-4e79-98ed-8f6df8fa495c)
