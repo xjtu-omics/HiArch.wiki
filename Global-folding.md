@@ -61,5 +61,15 @@ The score represents similarity to 10 common folding types (5 intra-chromosomal 
 <img width="865" height="297" alt="image" src="https://github.com/user-attachments/assets/0695243b-fc83-4eff-8d8f-ee2baade9028" />
 
 
-### Workflow
+### Overall workflow for global folding
 ![Fig S24](https://github.com/user-attachments/assets/855b6a8f-9560-4d54-8953-feeaddab6e9c)
+(A) Preprocessing for large-scale pattern enhancement, including average pooling, centralization and symmetrization. Representative examples include Papaver somniferum (center- and end-anchor), Gallus gallus (end-anchor) and Homo sapiens (no obvious global folding).
+
+(B) CenterFinder algorithm for center anchor detection. Dual-mode computational framework identifies folding centers: “intra X” mode is optimized for center-end-axis patterns, while “inter row sum” mode is optimized for anchors with elevated inter-chromosomal contacts.
+
+(C) Overview of global folding pattern mining. The four-stage analytical workflow includes training set curation, pre-processing, pattern mining and quantification of global folding. This pipeline resolves global folding architectures, enabling cross-species comparison of large-scale genome organization.
+
+### Robust reproducibility of global folding pattern mining
+![Fig S25](https://github.com/user-attachments/assets/cb87a817-871b-4ec5-95d5-ba48c4b31026)
+
+Global folding patterns were re-identified  through an independent run with randomized dictionary matrix initialization. The conserved recovery of global folding patterns across randomized runs validates our pipeline’s algorithmic stability and insensitivity to initial conditions.
