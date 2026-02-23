@@ -15,6 +15,8 @@ This script spatially filters the normalized map to reveal large-scale patterns 
 ### Manual Anchor Selection
 Automatically chosen anchors can sometimes be incorrect due to noise. The script provides alternative anchors for manual override using the `-ac` parameter.
 
+Manually chosed methdos and changed anchors for 1,025 species in main manuscript are documented in SF species_anchor_method and SF anchor_change.
+
 **Example: *Acropora millepora***
 The initial run selected incorrect anchors (green circles) for chromosomes 2 and 5. Better candidates are marked by blue circles.
 
